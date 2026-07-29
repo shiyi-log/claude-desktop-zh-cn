@@ -137,6 +137,15 @@ CC Switch skills 同步会扫描 `~/.cc-switch/skills` 下包含 `SKILL.md` 的�
 - macOS 两种安装模式都会对修改后的应用做本机 ad-hoc 重签名；Windows 模式 2 会破坏 `Claude.exe` 的 Authenticode 签名。签名相关功能是否可用，应以当前 Claude Desktop 版本的实际验证结果为准。
 - 在线账号页面由 `claude.ai` 动态更新，DOM 汉化依赖英文原文匹配；上游文案变化后可能出现少量漏翻，需要更新本项目词表。
 
+## 授权说明
+
+本仓库是 [javaht/claude-desktop-zh-cn](https://github.com/javaht/claude-desktop-zh-cn) 的衍生版本。**上游项目未声明任何开源许可证**，因此其授权条款处于不明确状态：
+
+- 原项目的著作权归原作者所有，本仓库不对上游代码主张任何权利，也无法代其选择许可证。
+- 本仓库新增的部分（重建的简体词表、`dynamic` 语言文件、bundle 内 `defaultMessage` 汉化逻辑、繁体包补齐）同样不附加额外限制，仅供个人使用与学习。
+- 词表内容派生自 Claude Desktop 自带的英文资源，其中的产品文案著作权归 Anthropic 所有。
+- 若你打算基于本仓库做再分发或商业用途，请先与上游作者及 Anthropic 确认授权，不要依赖本说明作为授权依据。
+
 ## 免责声明
 
 本项目为非官方中文补丁，会修改本机 Claude Desktop 的资源文件及相关本地配置，不会修改 Claude 服务端账号数据。Claude Desktop 更新后资源结构可能变化；若补丁失败，请先恢复原版应用并更新本项目，不要在安装未完成的状态下反复运行脚本。
